@@ -11,4 +11,4 @@
 - [x] Conferir as receitas e o Bloco 6 na página.
 - [x] Trocar as 11 fotos das receitas pelas fotos reais enviadas pelo usuário.
 - [x] Ajustar os trechos de quantidade para 25 (FAQ das 25 aulas, videoaulas vitalícias e "25 receitas de bolo gelado").
-- [ ] Ajustar a descrição de SEO, que ainda diz "11 receitas" — esperando o usuário confirmar.
+- [x] Ajustar a descrição de SEO para "25 receitas de bolo gelado".

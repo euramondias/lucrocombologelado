@@ -23,9 +23,9 @@ export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
       { title: "Lucro com Bolo Gelado" },
-      { name: "description", content: "Aprenda 11 receitas de bolo gelado em videoaulas passo a passo, com versões embrulhadas e na marmita. Conheça o preparo, a precificação e dicas para começar a vender." },
+      { name: "description", content: "Aprenda 25 receitas de bolo gelado em videoaulas passo a passo, com versões embrulhadas e na marmita. Conheça o preparo, a precificação e dicas para começar a vender." },
       { property: "og:title", content: "Lucro com Bolo Gelado" },
-      { property: "og:description", content: "Aprenda 11 receitas de bolo gelado em videoaulas passo a passo, com versões embrulhadas e na marmita. Conheça o preparo, a precificação e dicas para começar a vender." },
+      { property: "og:description", content: "Aprenda 25 receitas de bolo gelado em videoaulas passo a passo, com versões embrulhadas e na marmita. Conheça o preparo, a precificação e dicas para começar a vender." },
       { property: "og:type", content: "website" },
       { property: "og:url", content: "https://lucrocombologelado.lovable.app/" },
       { property: "og:image", content: "https://lucrocombologelado.lovable.app/__l5e/assets-v1/9302f37d-f12a-4ec3-9c8f-ade7e51a4d66/hero.jpeg" },
