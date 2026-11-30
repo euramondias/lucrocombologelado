@@ -69,7 +69,7 @@ const WHY = [
 
 const INCLUDED = [
   "Aulas em vídeo com as receitas incluídas no curso",
-  "11 receitas de bolo gelado",
+  "25 receitas de bolo gelado",
   "Versões embrulhadas e preparadas na marmita",
   "Conteúdo demonstrativo de diferentes sabores",
   "Orientações de organização e planejamento de vendas",
@@ -77,13 +77,13 @@ const INCLUDED = [
 
 const FAQ = [
   { q: "Preciso ter experiência com confeitaria?", a: "Não. O curso foi desenvolvido para iniciantes. Você vai aprender a preparar diferentes receitas de bolos gelados, acompanhando as videoaulas passo a passo, mesmo que nunca tenha feito antes." },
-  { q: "Quantas receitas vou aprender?", a: "São 27 aulas em vídeo com diferentes receitas de bolos gelados, incluindo sabores clássicos, especiais, versões na marmitinha e fatias de confeitaria." },
+  { q: "Quantas receitas vou aprender?", a: "São 25 aulas em vídeo com diferentes receitas de bolos gelados, incluindo sabores clássicos, especiais, versões na marmitinha e fatias de confeitaria." },
   { q: "Como funcionam as videoaulas?", a: "As aulas são práticas e demonstrativas, mostrando o preparo das receitas passo a passo. Você pode assistir e rever quantas vezes quiser." },
   { q: "Posso fazer os bolos em casa?", a: "Sim! Você pode preparar as receitas na sua própria cozinha, utilizando utensílios comuns e ingredientes que encontra facilmente em supermercados." },
   { q: "Preciso investir muito para começar?", a: "Não necessariamente. Você pode começar com receitas mais simples e ingredientes acessíveis, organizando suas compras de acordo com o que pretende preparar." },
   { q: "Como posso começar a vender bolos gelados?", a: "Você pode começar preparando as receitas, definindo seus preços e divulgando seus produtos para pessoas próximas e pelas redes sociais. O curso também apresenta diferentes opções para diversificar seu cardápio." },
   { q: "Como recebo o acesso ao curso?", a: "Após a confirmação do pagamento, você recebe as instruções de acesso por e-mail e já pode começar a assistir às aulas." },
-  { q: "Por quanto tempo terei acesso?", a: "O acesso é vitalício! Você poderá assistir às 27 videoaulas quando quiser e rever o conteúdo sempre que precisar, conforme as condições da plataforma." },
+  { q: "Por quanto tempo terei acesso?", a: "O acesso é vitalício! Você poderá assistir às 25 videoaulas quando quiser e rever o conteúdo sempre que precisar, conforme as condições da plataforma." },
   { q: "Posso assistir pelo celular?", a: "Sim! Você pode acessar o curso pelo celular, tablet ou computador com acesso à internet." },
   { q: "E se eu não gostar do curso?", a: "Você tem 7 dias de garantia incondicional! Se não gostar do conteúdo por qualquer motivo, basta solicitar o reembolso dentro desse prazo e receber 100% do valor pago de volta." },
 ];
